@@ -24,6 +24,7 @@ node_modules/
 out/
 frontend/.next/
 frontend/node_modules/
+*.tsbuildinfo
 
 # OS
 .DS_Store
